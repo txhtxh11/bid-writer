@@ -1,0 +1,20 @@
+# 投标资料/历史标书（太大，不含在仓库）
+knowledge/past_bids/
+knowledge/certificates/
+
+# 输出文件
+output/*.docx
+output/*.py
+!output/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.zip
