@@ -11,24 +11,36 @@
 
 ## 📦 安装
 
-### 1. 安装到 OpenClaw
+### 一键安装（推荐）
+
+在 OpenClaw 聊天中发送：
+
+> 请帮我安装 bid-writer 技能：
+> git clone https://github.com/txhtxh11/bid-writer.git 到 skills 目录
+> pip install python-docx pdfplumber pypdf
+
+或手动执行：
 
 ```bash
-# 复制技能文件夹到 OpenClaw 工作区
-cp -r bid-writer ~/.openclaw/workspace/skills/
+# Mac / Linux
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/txhtxh11/bid-writer.git
+pip install python-docx pdfplumber pypdf
 
-# 安装 Python 依赖
+# Windows (PowerShell)
+cd $env:USERPROFILE\.openclaw\workspace\skills
+git clone https://github.com/txhtxh11/bid-writer.git
 pip install python-docx pdfplumber pypdf
 ```
 
-### 2. 准备知识库
+### 准备知识库
 
 ```bash
 # 编辑公司信息
-nano ~/.openclaw/workspace/skills/bid-writer/references/company.md
+nano bid-writer/references/company.md
 
 # 放入历史中标标书
-cp 旧投标书.docx ~/.openclaw/workspace/skills/bid-writer/knowledge/past_bids/
+cp 旧投标书.docx bid-writer/knowledge/past_bids/
 ```
 
 ## 🚀 使用
